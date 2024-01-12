@@ -1,11 +1,6 @@
 # Getting data from HIP into daisy
-## Contents
-1. [Download potential and topography](#download-potential-and-topography)
-2. [Finding the correct coordinate](#finding-the-correct-coordinate)
-3. [Extracting data from HIP files](#extracting-data-from-hip-files)
 
-
-# Download potential and topography
+## Download potential and topography
 Go to https://hip.dataforsyningen.dk/
 
 <details>
